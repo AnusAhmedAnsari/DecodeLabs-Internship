@@ -1,0 +1,110 @@
+# Simple Recommendation System
+
+print("=== Simple Recommendation System ===")
+
+print("\nChoose your interest:")
+print("1. Movies")
+print("2. Books")
+print("3. Music")
+print("4. Games")
+
+choice = input("\nEnter your choice: ").lower()
+
+if choice == "1" or choice == "movies":
+    genre = input("Which genre do you like? (action/comedy/horror): ").lower()
+
+    if genre == "action":
+        print("\nRecommended Movies:")
+        print("- John Wick")
+        print("- Mad Max: Fury Road")
+        print("- Mission Impossible")
+
+    elif genre == "comedy":
+        print("\nRecommended Movies:")
+        print("- The Mask")
+        print("- Home Alone")
+        print("- Free Guy")
+
+    elif genre == "horror":
+        print("\nRecommended Movies:")
+        print("- The Conjuring")
+        print("- Insidious")
+        print("- IT")
+
+    else:
+        print("No recommendations found.")
+
+elif choice == "2" or choice == "books":
+    genre = input("Which genre do you like? (fiction/science/history): ").lower()
+
+    if genre == "fiction":
+        print("\nRecommended Books:")
+        print("- Harry Potter")
+        print("- The Alchemist")
+        print("- The Hobbit")
+
+    elif genre == "science":
+        print("\nRecommended Books:")
+        print("- A Brief History of Time")
+        print("- Cosmos")
+        print("- The Selfish Gene")
+
+    elif genre == "history":
+        print("\nRecommended Books:")
+        print("- Sapiens")
+        print("- Guns, Germs, and Steel")
+        print("- The Silk Roads")
+
+    else:
+        print("No recommendations found.")
+
+elif choice == "3" or choice == "music":
+    genre = input("Which genre do you like? (pop/rock/rap): ").lower()
+
+    if genre == "pop":
+        print("\nRecommended Artists:")
+        print("- Taylor Swift")
+        print("- Ed Sheeran")
+        print("- Dua Lipa")
+
+    elif genre == "rock":
+        print("\nRecommended Artists:")
+        print("- Queen")
+        print("- Imagine Dragons")
+        print("- Linkin Park")
+
+    elif genre == "rap":
+        print("\nRecommended Artists:")
+        print("- Eminem")
+        print("- Drake")
+        print("- Kendrick Lamar")
+
+    else:
+        print("No recommendations found.")
+
+elif choice == "4" or choice == "games":
+    genre = input("Which type do you like? (action/racing/sports): ").lower()
+
+    if genre == "action":
+        print("\nRecommended Games:")
+        print("- GTA V")
+        print("- Red Dead Redemption 2")
+        print("- Assassin's Creed")
+
+    elif genre == "racing":
+        print("\nRecommended Games:")
+        print("- Forza Horizon 5")
+        print("- Need for Speed")
+        print("- Gran Turismo")
+
+    elif genre == "sports":
+        print("\nRecommended Games:")
+        print("- EA Sports FC")
+        print("- NBA 2K")
+        print("- Cricket 24")
+
+    else:
+        print("No recommendations found.")
+
+else:
+    print("Invalid choice.")
